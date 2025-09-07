@@ -1,0 +1,871 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#F9FAFB"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:id="@+id/main_scrollview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="16"
+        android:clipToPadding="false">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="100dp">
+
+            <ImageView
+                android:id="@+id/main_logo"
+                android:layout_width="250dp"
+                android:layout_height="250dp"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logobanana"
+                android:contentDescription="Logo Aplikasi Banana Guardian" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Penyakit Daun"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1F2937"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_healthy_leaf"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/healthyleaf"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Daun Pisang Sehat"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Daun Sehat"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Kondisi daun pisang yang normal dan bebas penyakit."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_cordana"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/cordana"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Penyakit Cordana"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Cordana Disease"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Penyakit bercak daun dengan tepi kuning yang khas."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_pestalotiopsis"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pestaliopsis"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Penyakit Pestalotiopsis"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pestalotiopsis Disease"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Menyebabkan bercak-bercak kecil berwarna coklat tua."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_sigatoka"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/sigatokadisease"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Penyakit Sigatoka"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Sigatoka Disease"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Penyakit bercak daun paling merusak secara ekonomi."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_moko"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/moko"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Penyakit Moko"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Moko Disease"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Penyakit layu bakteri yang menyerang daun muda."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_panama"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/panama"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Penyakit Panama"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Panama Disease"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Penyakit layu jamur yang dimulai dari daun tua."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Penyakit Batang"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1F2937"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_healthy_trunk"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/healthtreetrunk"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Batang Pisang Sehat"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Batang Sehat"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Kondisi batang semu yang kokoh dan bebas hama."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_pseudostem_weevil"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pseudostemweevil"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Hama Pseudostem Weevil"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pseudostem Weevil"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Hama kumbang yang menggerek dan merusak batang."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Penyakit Buah"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1F2937"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_healthy_fruit"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/healthfruit"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Buah Pisang Sehat"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Buah Sehat"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Kualitas buah optimal, kulit mulus, dan bebas cacat."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_rotten_fruit"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/rottenfruit"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Buah Pisang Busuk"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Buah Busuk"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Proses dekomposisi jaringan buah oleh mikroorganisme."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_bdd"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/bananabloodisease"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Penyakit Darah Pisang"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Banana Blood Disease"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Menyebabkan pembusukan dan cairan merah pada buah."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jenis Pisang"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#1F2937"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_pisang_ambon"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangambon"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Ambon"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Ambon"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Daging buah lembut, manis, dan beraroma harum."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_pisang_barangan"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangbarangan"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Barangan"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Barangan"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Daging buah oranye, rasa sangat manis sedikit asam."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_pisang_cavendish"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangcavendish"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Cavendish"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Cavendish"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang standar ekspor global dengan kulit mulus."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_pisang_kepok"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangkepok"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Kepok"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Kepok"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang olahan utama di Indonesia, bentuknya pipih."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_pisang_nangka"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangnangka"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Nangka"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Nangka"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tetap hijau saat matang, aroma khas seperti nangka."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_pisang_raja"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangraja"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Raja"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Raja"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Dianggap pisang terbaik, daging oranye, sangat manis."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginBottom="18dp">
+                <LinearLayout
+                    android:id="@+id/layout_pisang_susu"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangsusu"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Susu"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Susu"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ukuran kecil, rasa sangat manis dan bertekstur lembut."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/layout_pisang_tanduk"
+                    android:layout_width="0dp"
+                    android:layout_height="220dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="9dp"
+                    android:background="@drawable/cr10bffffff"
+                    android:elevation="4dp"
+                    android:orientation="vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_margin="12dp"
+                        android:src="@drawable/pisangtanduk"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Gambar Pisang Tanduk"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pisang Tanduk"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textAlignment="center"
+                        android:layout_marginHorizontal="12dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ukuran besar, cocok untuk diolah (digoreng/direbus)."
+                        android:textSize="10sp"
+                        android:layout_marginTop="6dp"
+                        android:layout_marginHorizontal="12dp"
+                        tools:ignore="SmallSp" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#FFFFFF"
+        android:elevation="8dp"
+        android:paddingVertical="16dp">
+
+        <ImageView
+            android:id="@+id/camera"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_centerInParent="true"
+            android:background="@drawable/circle_background"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cameraicon1"
+            android:contentDescription="Tombol Kamera untuk Deteksi"/>
+    </RelativeLayout>
+
+</LinearLayout>
